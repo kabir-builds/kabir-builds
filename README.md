@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Kabir
 
-<!--
-**kabir-builds/kabir-builds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer in Hyderabad, India. Illustrator and motion designer behind [@raj_illustrate](https://instagram.com/raj_illustrate).
 
-Here are some ideas to get you started:
+I build products, visuals and systems — and I think in first principles: understand the problem, strip it to physics and logic, then build up.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently building
+
+- **Personal Jira** — a Jira-style board for daily life: habits, goals, weekly sprints and tasks, with a dark Linear-style UI.
+- **Motion & illustration** — vector portraits and brand reels, one stroke at a time.
+
+## Elsewhere
+
+- Instagram: [@raj_illustrate](https://instagram.com/raj_illustrate)
+- X: [@rajillustrate](https://x.com/rajillustrate)
+
+---
+
+*Lines, colors & stories.*
