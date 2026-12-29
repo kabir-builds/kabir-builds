@@ -25,7 +25,7 @@ I think in first principles: understand the problem, strip it to physics and log
 
 | Project | What it is |
 |---|---|
-| **Personal Jira** | A Jira-style board for daily life — habits, goals, weekly sprints and tasks in a dark, Linear-style UI with a Three.js backdrop |
+| [**Personal Jira**](https://github.com/kabir-builds/personal-jira) | A Jira-style board for daily life — habits, goals, weekly sprints and tasks in a dark, Linear-style UI with a Three.js backdrop |
 | **Motion & illustration** | Vector portraits and brand reels — one stroke at a time |
 
 ## Elsewhere
